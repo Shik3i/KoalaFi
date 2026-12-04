@@ -20,8 +20,8 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@playwright/test": "^1.60.0",
-		"@sveltejs/adapter-static": "^3.0.10",
-		"@sveltejs/kit": "^2.70.4",
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.5.0",
 		"@sveltejs/vite-plugin-svelte": "^7.1.2",
 		"@types/node": "^22",
 		"eslint": "^10.4.1",
@@ -45,7 +45,7 @@
 	},
 	"overrides": {
 		"brace-expansion": "^5.0.12",
-		"cookie": "0.7.2",
+		"cookie": "^2.0.1",
 		"postcss": "8.5.26"
 	}
 }
