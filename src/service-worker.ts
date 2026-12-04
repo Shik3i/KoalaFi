@@ -1,9 +1,10 @@
 /// <reference lib="webworker" />
 
-import { build, files, prerendered, version } from '$service-worker';
+import { assets, immutable, prerendered } from '$app/manifest';
+import { version } from '$app/env';
 
 const CACHE_NAME = `koalafi-cache-${version}`;
-const ASSETS = [...build, ...files, ...prerendered];
+const ASSETS = [...immutable, ...assets, ...prerendered];
 const ASSET_PATHS = new Set(ASSETS);
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
