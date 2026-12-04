@@ -12,6 +12,14 @@
 		"strict": true,
 		"moduleResolution": "bundler"
 	},
-	"exclude": ["src/service-worker.ts", ".svelte-kit/**", "build/**", "node_modules/**"],
-	"include": ["src/**/*.d.ts", "src/**/*.ts", "src/**/*.svelte"]
+	"exclude": [
+		".svelte-kit/**",
+		"build/**",
+		"node_modules/**"
+	],
+	"include": [
+		"src/**/*.d.ts",
+		"src/**/*.ts",
+		"src/**/*.svelte"
+	]
 }

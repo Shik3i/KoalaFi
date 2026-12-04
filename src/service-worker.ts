@@ -4,7 +4,8 @@ import { assets, immutable, prerendered } from '$app/manifest';
 import { version } from '$app/env';
 
 const CACHE_NAME = `koalafi-cache-${version}`;
-const ASSETS = [...immutable, ...assets, ...prerendered];
+// kit 3 exports `{ path }` objects; cache.addAll needs plain URL strings.
+const ASSETS = [...immutable, ...assets, ...prerendered].map((entry) => entry.path);
 const ASSET_PATHS = new Set(ASSETS);
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
