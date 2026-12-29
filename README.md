@@ -67,6 +67,14 @@ docker compose -f docker-compose.example.yml up --build
 
 `docker-compose.example.yml` expects an external `caddy_net` network and uses `read_only: true` with writable tmpfs mounts for Caddy runtime paths.
 
+Published images carry a signed [artifact attestation](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations) (build provenance and SBOM) that binds the digest to this repository and its release workflow:
+
+```bash
+gh attestation verify oci://ghcr.io/shik3i/koalafi:latest -R Shik3i/KoalaFi
+```
+
+Images published before the attestation step existed have none.
+
 ## Deployment Notes
 
 - Image name is prepared as `ghcr.io/shik3i/koalafi`.
